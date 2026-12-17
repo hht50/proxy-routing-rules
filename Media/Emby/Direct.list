@@ -72,3 +72,7 @@ DOMAIN-SUFFIX,servers.xeton.dev
 DOMAIN-KEYWORD,emby.wtf
 DOMAIN-KEYWORD,jmsooo
 DOMAIN-KEYWORD,odysseyplus
+
+# Rex 使用的直连媒体服务
+DOMAIN,emby1.5671234.xyz
+DOMAIN,embygogo.entertang.work
