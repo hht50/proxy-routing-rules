@@ -6,6 +6,8 @@ DOMAIN-SUFFIX,115cdn.de
 
 # Emby 服务端与播放接口（原 Services.list，统一走 Emby）
 DOMAIN,emby.bbqwq.com
+# 略略略 · Rex 实播 R2，2026-12-17 香港出口通过
+DOMAIN,42a39b3544d00fbe62753977d357ef71.r2.cloudflarestorage.com
 DOMAIN,link00.okemby.org
 DOMAIN,link01.okemby.org
 DOMAIN,tfel-emby.pages.dev
