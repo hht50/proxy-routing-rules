@@ -373,3 +373,11 @@ DOMAIN-SUFFIX,176560kk.workers.dev
 # 下载与支付服务（原 Services/Download-Payment.list）
 DOMAIN,paymentico.com
 DOMAIN,loo3laej.com
+
+# Rex 模块接口，精确匹配以免影响同域其他服务
+DOMAIN,111.1rck.cc
+DOMAIN,444.015hsck.cc
+DOMAIN,444.011hsck.cc
+DOMAIN,111.1xck.cc
+DOMAIN,222.013hsck.cc
+DOMAIN,333.1yck.cc
