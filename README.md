@@ -12,6 +12,7 @@
 | [合并推送](Apple/Push-Unified.list) | Surge 的 Apple APNs 与极光推送 | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Apple/Push-Unified.list) |
 | [小米互联](Xiaomi/HyperConnect.list) | 实测域名和 IP | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Xiaomi/HyperConnect.list) |
 | [越南通用](vngeneral) | 越南地区通用规则 | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/vngeneral) |
+| [远程桌面直连](Network/Remote-Desktop.list) | ToDesk、向日葵、RustDesk、AnyDesk、TeamViewer、Splashtop、Windows 远程桌面和快速助手。网关端仅能按可见域名匹配 | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Network/Remote-Desktop.list) |
 | [合并直连](Network/Combined-Direct.list) | 局域网域名、指定网段、115 网盘、酷安头像、Parallels 与字节跳动 SDK | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Network/Combined-Direct.list) |
 
 ## 快速接入
