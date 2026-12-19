@@ -10,7 +10,6 @@ DOMAIN,42a39b3544d00fbe62753977d357ef71.r2.cloudflarestorage.com
 DOMAIN,link00.okemby.org
 DOMAIN,link01.okemby.org
 DOMAIN,tfel-emby.pages.dev
-DOMAIN,emby.bangumi.ca
 DOMAIN,levildewhite.liminalnet.team
 DOMAIN,api.1080zyku.com
 DOMAIN,api.xinlangapi.com
@@ -28,7 +27,7 @@ DOMAIN,cn-1.lyrebirdemby.online
 IP-CIDR,148.135.93.213/32,no-resolve
 DOMAIN,home.wwang.pw,extended-matching
 IP-CIDR,222.128.55.152/32,no-resolve
-DOMAIN,live5.tdm.com.mo:443,extended-matching
+DOMAIN,live5.tdm.com.mo,extended-matching
 DOMAIN,smt.1678520.xyz
 IP-CIDR,1.222.207.80/32,no-resolve
 DOMAIN-SUFFIX,willfonk.com
@@ -38,7 +37,6 @@ DOMAIN,1678520.xyz,extended-matching
 DOMAIN,cdn8.rr.nu,extended-matching
 DOMAIN,188766.xyz
 DOMAIN,iptv-org.github.io
-DOMAIN,bit.ly
 DOMAIN,fanmingming.cn
 DOMAIN,gh.aptv.app
 DOMAIN,emby.levilde.bond
