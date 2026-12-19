@@ -12,7 +12,7 @@
 | [合并推送](Apple/Push-Unified.list) | Surge 的 Apple APNs 与极光推送 | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Apple/Push-Unified.list) |
 | [小米互联](Xiaomi/HyperConnect.list) | 实测域名和 IP | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Xiaomi/HyperConnect.list) |
 | [越南通用](vngeneral) | 越南地区通用规则 | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/vngeneral) |
-| [远程桌面直连](Network/Remote-Desktop.list) | ToDesk、向日葵、RustDesk、AnyDesk、TeamViewer、Splashtop、Windows 远程桌面、快速助手、RayLink、网易 UU 远程、Parsec、Moonlight、Sunshine、腾讯会议远控、Windows App、NoMachine、RealVNC、TightVNC、DWService、RemotePC 与 HopToDesk。网关无法识别下游设备进程。QQ 远程协助沿用原分流，尚未验证独立端点。Chrome 远程桌面专用域名由客户端单独分流到 Google | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Network/Remote-Desktop.list) |
+| [远程桌面直连](Network/Remote-Desktop.list) | ToDesk、向日葵、RustDesk、AnyDesk、TeamViewer、Splashtop、Windows 远程桌面、快速助手、RayLink、网易 UU 远程、Parsec、Moonlight、Sunshine、腾讯会议远控、Windows App、NoMachine、RealVNC、TightVNC、DWService、RemotePC 与 HopToDesk。含 NoMachine 后台组件及 TeamViewer QuickSupport。网关无法识别下游设备进程。QQ 远程协助沿用原分流，尚未验证独立端点。Chrome 远程桌面专用域名由客户端单独分流到 Google | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Network/Remote-Desktop.list) |
 | [合并直连](Network/Combined-Direct.list) | 局域网域名、指定网段、115 网盘、酷安头像、Parallels 与字节跳动 SDK | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Network/Combined-Direct.list) |
 
 ## 快速接入
@@ -46,6 +46,13 @@ rules:
 ```
 
 [代理配置仓库](https://github.com/hht50/proxy-client-configs) 提供现有 Mihomo 配置和客户端资料。
+
+### 远程桌面分流验证
+
+- Surge Mac 在本机配置中按应用包路径识别辅助进程。共享列表只存放域名与精确进程名。
+- Mihomo 的 Windows 定制 AnyDesk 另按标准安装路径匹配。便携版改名后，应按实际进程补充精确规则。
+- OpenClash 使用同一份 classical 列表，按可见的 nomachine.com、teamviewer.com、teamviewer.cn、anydesk.com 等域名分流。下游设备连接裸 IP 时，在客户端核对进程和目标地址，不按公共端口统一直连。
+- 验收时分别检查控制会话、文件传输和中继连接的实际策略。仅命中官网不代表远控通道也已命中。
 
 ## 规则目录
 
