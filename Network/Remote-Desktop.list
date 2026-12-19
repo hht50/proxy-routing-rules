@@ -56,3 +56,28 @@ PROCESS-NAME,msrdc.exe
 PROCESS-NAME,QuickAssist.exe
 DOMAIN,remoteassistance.support.services.microsoft.com
 DOMAIN,relay.support.services.microsoft.com
+
+# RayLink
+DOMAIN-SUFFIX,raylink.live
+PROCESS-NAME,RayLink
+PROCESS-NAME,RayLink.exe
+PROCESS-NAME,RayLinkCapturer.exe
+
+# 网易 UU 远程 | 不包含 UU 加速器或通用下载器
+DOMAIN-SUFFIX,uuyc.163.com
+DOMAIN,uuyc-xy.webapp.163.com
+PROCESS-NAME,GameViewer.exe
+PROCESS-NAME,GameViewerService.exe
+PROCESS-NAME,GameViewerServer.exe
+
+# Parsec
+DOMAIN-SUFFIX,parsec.app
+DOMAIN,builds.parsecgaming.com
+PROCESS-NAME,parsecd
+PROCESS-NAME,parsecd.exe
+
+# Moonlight / Sunshine | 仅按客户端或主机进程匹配
+PROCESS-NAME,Moonlight
+PROCESS-NAME,Moonlight.exe
+PROCESS-NAME,sunshine
+PROCESS-NAME,sunshine.exe
