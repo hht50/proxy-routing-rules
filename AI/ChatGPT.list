@@ -20,3 +20,8 @@ PROCESS-NAME,Skydive
 PROCESS-NAME,Skydive.exe
 PROCESS-NAME,ChatGPT.exe
 PROCESS-NAME,codex-computer-use-swift.exe
+
+# Skydive Windows IP fallback (observed 2026-12-19)
+IP-CIDR,172.214.226.198/32,no-resolve
+IP-CIDR,20.12.234.67/32,no-resolve
+IP-CIDR,20.80.28.195/32,no-resolve
