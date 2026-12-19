@@ -14,6 +14,7 @@ DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,o33249.ingest.us.sentry.io
 
 # OpenAI Desktop & Computer Use (macOS / Windows)
 PROCESS-NAME,Skydive
