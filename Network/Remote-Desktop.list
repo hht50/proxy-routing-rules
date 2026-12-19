@@ -81,3 +81,48 @@ PROCESS-NAME,Moonlight
 PROCESS-NAME,Moonlight.exe
 PROCESS-NAME,sunshine
 PROCESS-NAME,sunshine.exe
+
+# 腾讯会议 | 远程控制与公网配对，不包含普通会议及 QQ 主进程
+DOMAIN,wemeet.ctrl.qq.com
+DOMAIN,wemeet.rc.qq.com
+
+# Windows App / Azure Virtual Desktop | msrdc.exe 已在上方
+DOMAIN,windows.cloud.microsoft
+DOMAIN,windows365.microsoft.com
+DOMAIN-SUFFIX,wvd.microsoft.com
+
+# NoMachine
+PROCESS-NAME,nxplayer
+PROCESS-NAME,nxplayer.exe
+PROCESS-NAME,nxserver
+PROCESS-NAME,nxserver.exe
+PROCESS-NAME,nxnode
+PROCESS-NAME,nxnode.exe
+
+# RealVNC | 通用 VNC 进程名也可能匹配其他 VNC 客户端
+DOMAIN-SUFFIX,services.vnc.com
+PROCESS-NAME,vncviewer
+PROCESS-NAME,vncviewer.exe
+PROCESS-NAME,vncserver
+PROCESS-NAME,vncserver.exe
+
+# TightVNC
+PROCESS-NAME,tvnviewer.exe
+PROCESS-NAME,tvnserver.exe
+
+# DWService
+DOMAIN-SUFFIX,dwservice.net
+PROCESS-NAME,dwagent.exe
+PROCESS-NAME,dwagent_x86.exe
+
+# RemotePC
+DOMAIN-SUFFIX,remotepc.com
+PROCESS-NAME,RemotePCDesktop.exe
+PROCESS-NAME,RemotePCService.exe
+PROCESS-NAME,RPCCoreViewer.exe
+PROCESS-NAME,RPCViewerUI.exe
+
+# HopToDesk
+DOMAIN-SUFFIX,hoptodesk.com
+PROCESS-NAME,HopToDesk
+PROCESS-NAME,HopToDesk.exe
