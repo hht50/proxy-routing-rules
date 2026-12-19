@@ -19,7 +19,8 @@ DOMAIN-SUFFIX,ls.apple.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN-SUFFIX,apps.mzstatic.com
-DOMAIN-KEYWORD,siri
+# Siri 仅匹配 Apple 旗下服务，避免误选名称含 siri 的第三方域名
+DOMAIN-SUFFIX,siri.apple.com
 DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,api-siri-prod.apple.com
