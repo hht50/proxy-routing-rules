@@ -10,10 +10,17 @@ PROCESS-NAME,ToDesk_Service
 PROCESS-NAME,ToDesk_Session_Proxy
 PROCESS-NAME,ToDesk.exe
 PROCESS-NAME,ToDesk_Service.exe
+PROCESS-NAME,ToDesk_Session.exe
 PROCESS-NAME,ToDesk_Session_Proxy.exe
 
-# 向日葵 | 仅指定向日葵子域，避免覆盖其他 Oray 产品
+# 向日葵 | 仅匹配指定子域和连接主机，避免覆盖其他 Oray 产品
 DOMAIN-SUFFIX,sunlogin.oray.com
+DOMAIN,client.oray.net
+DOMAIN,phrc01.oray.com
+DOMAIN,rc01.oray.com
+DOMAIN,rc02.oray.com
+DOMAIN,rc03.oray.com
+DOMAIN,rc04.oray.com
 PROCESS-NAME,SunloginClient
 PROCESS-NAME,SunloginClient.exe
 PROCESS-NAME,SunloginRemote.exe
@@ -30,6 +37,7 @@ PROCESS-NAME,AnyDesk.exe
 
 # TeamViewer
 DOMAIN-SUFFIX,teamviewer.com
+DOMAIN-SUFFIX,teamviewer.cn
 PROCESS-NAME,TeamViewer
 PROCESS-NAME,TeamViewer.exe
 PROCESS-NAME,TeamViewer_Service.exe
@@ -40,8 +48,11 @@ DOMAIN-SUFFIX,splashtop.com
 DOMAIN-SUFFIX,splashtop.eu
 PROCESS-NAME,SRServer.exe
 PROCESS-NAME,SRManager.exe
+PROCESS-NAME,SRFeature.exe
 
 # Windows 远程桌面与快速助手
 PROCESS-NAME,mstsc.exe
 PROCESS-NAME,msrdc.exe
 PROCESS-NAME,QuickAssist.exe
+DOMAIN,remoteassistance.support.services.microsoft.com
+DOMAIN,relay.support.services.microsoft.com
