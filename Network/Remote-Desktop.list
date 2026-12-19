@@ -1,0 +1,47 @@
+# 远程桌面与远程协助 | 客户端引用时选择 DIRECT
+# 域名覆盖服务端，进程规则补充直接连接 IP 的会话。
+# 进程匹配需要客户端能识别本机进程。网关无法识别其他设备的进程。
+# 不按通用端口、云厂商网段或浏览器进程放行。
+
+# ToDesk
+DOMAIN-SUFFIX,todesk.com
+PROCESS-NAME,ToDesk
+PROCESS-NAME,ToDesk_Service
+PROCESS-NAME,ToDesk_Session_Proxy
+PROCESS-NAME,ToDesk.exe
+PROCESS-NAME,ToDesk_Service.exe
+PROCESS-NAME,ToDesk_Session_Proxy.exe
+
+# 向日葵 | 仅指定向日葵子域，避免覆盖其他 Oray 产品
+DOMAIN-SUFFIX,sunlogin.oray.com
+PROCESS-NAME,SunloginClient
+PROCESS-NAME,SunloginClient.exe
+PROCESS-NAME,SunloginRemote.exe
+
+# RustDesk
+DOMAIN-SUFFIX,rustdesk.com
+PROCESS-NAME,rustdesk
+PROCESS-NAME,rustdesk.exe
+
+# AnyDesk
+DOMAIN-SUFFIX,anydesk.com
+PROCESS-NAME,AnyDesk
+PROCESS-NAME,AnyDesk.exe
+
+# TeamViewer
+DOMAIN-SUFFIX,teamviewer.com
+PROCESS-NAME,TeamViewer
+PROCESS-NAME,TeamViewer.exe
+PROCESS-NAME,TeamViewer_Service.exe
+PROCESS-NAME,TeamViewer_Desktop.exe
+
+# Splashtop
+DOMAIN-SUFFIX,splashtop.com
+DOMAIN-SUFFIX,splashtop.eu
+PROCESS-NAME,SRServer.exe
+PROCESS-NAME,SRManager.exe
+
+# Windows 远程桌面与快速助手
+PROCESS-NAME,mstsc.exe
+PROCESS-NAME,msrdc.exe
+PROCESS-NAME,QuickAssist.exe
