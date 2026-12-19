@@ -69,10 +69,14 @@ DOMAIN,uuyc-xy.webapp.163.com
 PROCESS-NAME,GameViewer.exe
 PROCESS-NAME,GameViewerService.exe
 PROCESS-NAME,GameViewerServer.exe
+PROCESS-NAME,uuyc-mux.exe
+PROCESS-NAME,uuyc-cli.exe
+PROCESS-NAME,GameViewerLauncher.exe
 
 # Parsec
 DOMAIN-SUFFIX,parsec.app
 DOMAIN,builds.parsecgaming.com
+DOMAIN,parsecusercontent.com
 PROCESS-NAME,parsecd
 PROCESS-NAME,parsecd.exe
 
@@ -121,6 +125,19 @@ PROCESS-NAME,RemotePCDesktop.exe
 PROCESS-NAME,RemotePCService.exe
 PROCESS-NAME,RPCCoreViewer.exe
 PROCESS-NAME,RPCViewerUI.exe
+PROCESS-NAME,RemotePCUI.exe
+PROCESS-NAME,RemotePCLauncher.exe
+PROCESS-NAME,RPCFTViewer.exe
+PROCESS-NAME,RPCFTHost.exe
+PROCESS-NAME,RPCUtilityHost.exe
+PROCESS-NAME,RPCUtilityViewer.exe
+# macOS | 只按有产品标识的进程名匹配，排除通用 File Transfer
+PROCESS-NAME,RemotePCSuite
+PROCESS-NAME,RemotePCDesktop
+PROCESS-NAME,RemotePCView
+PROCESS-NAME,RemotePCViewer
+PROCESS-NAME,RemotePCHelper
+PROCESS-NAME,RemoteDPCService
 
 # HopToDesk
 DOMAIN-SUFFIX,hoptodesk.com
