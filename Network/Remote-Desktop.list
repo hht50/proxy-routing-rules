@@ -42,6 +42,10 @@ PROCESS-NAME,TeamViewer
 PROCESS-NAME,TeamViewer.exe
 PROCESS-NAME,TeamViewer_Service.exe
 PROCESS-NAME,TeamViewer_Desktop.exe
+PROCESS-NAME,TeamViewerQS
+PROCESS-NAME,TeamViewerQS.exe
+PROCESS-NAME,TeamViewerQS_x64.exe
+PROCESS-NAME,TeamViewerQS_64.exe
 
 # Splashtop
 DOMAIN-SUFFIX,splashtop.com
@@ -95,13 +99,19 @@ DOMAIN,windows.cloud.microsoft
 DOMAIN,windows365.microsoft.com
 DOMAIN-SUFFIX,wvd.microsoft.com
 
-# NoMachine
+# NoMachine | 网关仅匹配可见域名，纯 IP 连接不靠端口推断
+DOMAIN-SUFFIX,nomachine.com
 PROCESS-NAME,nxplayer
 PROCESS-NAME,nxplayer.exe
 PROCESS-NAME,nxserver
 PROCESS-NAME,nxserver.exe
 PROCESS-NAME,nxnode
 PROCESS-NAME,nxnode.exe
+PROCESS-NAME,nxplayer.bin
+PROCESS-NAME,nxserver.bin
+PROCESS-NAME,nxnode.bin
+PROCESS-NAME,nxd
+PROCESS-NAME,nxd.exe
 
 # RealVNC | 通用 VNC 进程名也可能匹配其他 VNC 客户端
 DOMAIN-SUFFIX,services.vnc.com
