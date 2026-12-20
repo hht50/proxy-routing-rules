@@ -13,3 +13,7 @@ DOMAIN-SUFFIX,ixigua.com
 DOMAIN-SUFFIX,fqnovel.com
 DOMAIN-SUFFIX,fqnovelpic.com
 DOMAIN-SUFFIX,amemv.com
+
+# 抖音 Mac 客户端图片，精确匹配，保留其他 byteimg.com 主机的原策略
+DOMAIN,p3-aweme-im-img.byteimg.com
+DOMAIN,p-pc-weboff.byteimg.com
