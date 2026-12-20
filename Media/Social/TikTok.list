@@ -6,7 +6,6 @@
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
-DOMAIN,trae-api-sg.mchost.guru
 
 # --- API核心 ---
 DOMAIN,api.tiktokv.com
@@ -47,7 +46,6 @@ DOMAIN-SUFFIX,bytedns.net
 
 DOMAIN-SUFFIX,capcut.com
 DOMAIN-SUFFIX,marscode.com
-DOMAIN-SUFFIX,trae.ai
 
 DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,ibyteimg.com
