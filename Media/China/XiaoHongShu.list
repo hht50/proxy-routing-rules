@@ -1,0 +1,12 @@
+# 小红书 / RedNote。客户端在监测端点拦截之后、浏览器进程规则之前绑定 DIRECT。
+# 主站、接口及图片视频
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xhscdn.net
+
+# 分享链接与客户端关联域名（com.xingin.discover）
+DOMAIN-SUFFIX,xhslink.com
+DOMAIN,rednote.com
+DOMAIN,www.rednote.com
+DOMAIN,oia.rednote.com
+DOMAIN,shortlink.rnote.com
