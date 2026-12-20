@@ -1,11 +1,5 @@
-# === Riot Core CDN ===
-DOMAIN-SUFFIX,riotcdn.net
+# Riot 游戏服务。Gameupdate 中的五个更新主机由下载规则处理。
+# 新增 riotcdn.net 更新主机时同步维护以下精确排除。
+AND,((DOMAIN-SUFFIX,riotcdn.net),(NOT,((DOMAIN,lol.secure.dyn.riotcdn.net))),(NOT,((DOMAIN,wildrift.secure.dyn.riotcdn.net))),(NOT,((DOMAIN,valorant.secure.dyn.riotcdn.net))),(NOT,((DOMAIN,ritoplus.secure.dyn.riotcdn.net))),(NOT,((DOMAIN,riot-client.secure.dyn.riotcdn.net))))
 DOMAIN-SUFFIX,riotgames.com
-
-# === Services ===
 DOMAIN-SUFFIX,pvp.net
-DOMAIN,data.riotgames.com
-
-# === Telemetry ===
-DOMAIN,telemetry.sgp.pvp.net
-DOMAIN,ekg.riotgames.com
