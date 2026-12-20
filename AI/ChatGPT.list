@@ -20,6 +20,7 @@ DOMAIN,o33249.ingest.us.sentry.io
 PROCESS-NAME,Skydive
 PROCESS-NAME,Skydive.exe
 PROCESS-NAME,ChatGPT.exe
+PROCESS-NAME,codex.exe
 PROCESS-NAME,codex-computer-use-swift.exe
 
 # Skydive Windows IP fallback (observed 2026-12-19)
