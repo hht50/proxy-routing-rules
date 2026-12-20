@@ -18,17 +18,12 @@ DOMAIN-SUFFIX,immigration.gov.tw
 
 # --- 国际新闻媒体 (News Media) ---
 DOMAIN-SUFFIX,nytimes.com
-DOMAIN-SUFFIX,bbc.com
-DOMAIN-SUFFIX,bbc.co.uk
 DOMAIN-SUFFIX,rfa.org
 DOMAIN-SUFFIX,voanews.com
 DOMAIN-SUFFIX,voachinese.com
-DOMAIN-SUFFIX,theguardian.com
 DOMAIN-SUFFIX,reuters.com
 DOMAIN-SUFFIX,wsj.com
 DOMAIN-SUFFIX,bloomberg.com
-DOMAIN-SUFFIX,ft.com
-DOMAIN-SUFFIX,economist.com
 DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,washingtonpost.com
 DOMAIN-SUFFIX,scmp.com
