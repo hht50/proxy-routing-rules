@@ -5,37 +5,14 @@
 DOMAIN-SUFFIX,pubgmobile.com
 DOMAIN-SUFFIX,igamecj.com
 DOMAIN-SUFFIX,proximabeta.com
-DOMAIN-SUFFIX,accounts.pubg.com
-DOMAIN-SUFFIX,api.pubg.com
-DOMAIN-SUFFIX,api.club.gpubgm.com
-
-DOMAIN-KEYWORD,pubgmobile
-DOMAIN-KEYWORD,pubg
-DOMAIN-KEYWORD,igame
+DOMAIN-SUFFIX,pubg.com
+DOMAIN-SUFFIX,gpubgm.com
 
 # ---- 数据 / 心跳 ----
 DOMAIN-SUFFIX,tdatamaster.com
 
 # ---- 语音服务 ----
 DOMAIN-SUFFIX,gcloudcs.com
-
-# ---- 游戏节点 ----
-
-# ========================
-# 💥 崩溃 / 日志（直连更稳）
-# ========================
-
-DOMAIN-SUFFIX,crashsight.wetest.net
-DOMAIN-SUFFIX,bugly.qq.com
-
-
-# ========================
-# 🚫 广告 / 统计（屏蔽）
-# ========================
-
-DOMAIN-SUFFIX,adjust.io
-DOMAIN-SUFFIX,appsflyer.com
-
 
 # ========================
 # 🌏 PUBG IP 分流（核心服务器）
