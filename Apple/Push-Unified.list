@@ -6,7 +6,7 @@ DOMAIN-SUFFIX,jpush.cn
 
 # Apple APNs 域名与辅助服务
 DOMAIN,identity.apple.com
-DOMAIN-KEYWORD,apple.com.edgekey.net
+DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,push-apple.com.akadns.net
 
