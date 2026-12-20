@@ -17,3 +17,22 @@ DOMAIN-SUFFIX,amemv.com
 # 抖音 Mac 客户端图片，精确匹配，保留其他 byteimg.com 主机的原策略
 DOMAIN,p3-aweme-im-img.byteimg.com
 DOMAIN,p-pc-weboff.byteimg.com
+
+# 抖音 Mac 客户端实测（2026-12-20），只匹配完整主机名，不扩展共享域名后缀。
+DOMAIN,api.feelgood.cn
+DOMAIN,frontier.snssdk.com
+DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com
+DOMAIN,lf-rc1.yhgfb-cn-static.com
+DOMAIN,lf-security.bytegoofy.com
+DOMAIN,lf3-config.bytetcc.com
+DOMAIN,lf3-pendah.bytetos.com
+DOMAIN,lf3-short.ibytedapm.com
+DOMAIN,mcs.zijieapi.com
+DOMAIN,mon.zijieapi.com
+DOMAIN,mssdk.bytedance.com
+DOMAIN,pc-mon.zijieapi.com
+DOMAIN,privacy.zijieapi.com
+DOMAIN,security.zijieapi.com
+DOMAIN,tnc0-aliec2.zijieapi.com
+DOMAIN,vc-gate-edge.ndcpp.com
+DOMAIN,vcs.zijieapi.com
