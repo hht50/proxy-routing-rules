@@ -10,15 +10,10 @@ DOMAIN,lrc.xms.mx
 
 # TMDB
 DOMAIN-SUFFIX,themoviedb.org
-DOMAIN,api.themoviedb.org
-DOMAIN,image.tmdb.org
 DOMAIN-SUFFIX,tmdb.org
 
 # Trakt
 DOMAIN-SUFFIX,trakt.tv
-DOMAIN,api.trakt.tv
-DOMAIN,api-staging.trakt.tv
-DOMAIN-SUFFIX,walter-r2.trakt.tv
 
 # IntroDB
 DOMAIN,api.introdb.app
