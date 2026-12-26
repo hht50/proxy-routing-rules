@@ -1,0 +1,19 @@
+# Steam 游戏内容下载直连（优先于 Steam 业务及客户端进程规则）
+# 仅收录专用内容 CDN；不包含社区用户资源、Steam 登录、连接检测或客户端更新。
+# 参考 SteamCN / GameDownload 上游清单，精确匹配共享 CDN 主机。
+DOMAIN-SUFFIX,steamcontent.com
+DOMAIN-SUFFIX,cdn-ali.content.steamchina.com
+DOMAIN-SUFFIX,cdn-qc.content.steamchina.com
+DOMAIN-SUFFIX,cdn-ws.content.steamchina.com
+DOMAIN,dl.steam.clngaa.com
+DOMAIN,dl.steam.ksyna.com
+DOMAIN,st.dl.bscstorage.net
+DOMAIN,st.dl.eccdnx.com
+DOMAIN,st.dl.pinyuncloud.com
+DOMAIN,steampipe.steamcontent.tnkjmec.com
+DOMAIN,edge.steam-dns.top.comcast.net
+DOMAIN,steam.eca.qtlglb.com
+DOMAIN,steam.naeu.qtlglb.com
+DOMAIN,steam.ru.qtlglb.com
+DOMAIN,steampipe-kr.akamaized.net
+DOMAIN,steampipe.akamaized.net
