@@ -13,7 +13,7 @@
 | [小米互联](Xiaomi/HyperConnect.list) | 实测域名和 IP | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Xiaomi/HyperConnect.list) |
 | [越南通用](vngeneral) | 越南地区通用规则 | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/vngeneral) |
 | [远程桌面直连](Network/Remote-Desktop.list) | ToDesk、向日葵、RustDesk、AnyDesk、TeamViewer、Splashtop、Windows 远程桌面、快速助手、RayLink、网易 UU 远程、Parsec、Moonlight、Sunshine、腾讯会议远控、Windows App、NoMachine、RealVNC、TightVNC、DWService、RemotePC 与 HopToDesk。含 NoMachine 后台组件及 TeamViewer QuickSupport。网关无法识别下游设备进程。QQ 远程协助沿用原分流，尚未验证独立端点。Chrome 远程桌面专用域名由客户端单独分流到 Google | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Network/Remote-Desktop.list) |
-| [合并直连](Network/Combined-Direct.list) | 局域网域名、指定网段、115 网盘、酷安头像、Parallels 与字节跳动 SDK | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Network/Combined-Direct.list) |
+| [合并直连](Network/Combined-Direct.list) | 局域网域名、指定网段、115 网盘、酷安头像、Parallels、字节跳动 SDK 与 Rex 官方 API、资源和更新下载 | [Raw](https://raw.githubusercontent.com/hht50/proxy-routing-rules/main/Network/Combined-Direct.list) |
 
 ## 快速接入
 
