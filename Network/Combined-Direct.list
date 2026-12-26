@@ -21,3 +21,8 @@ DOMAIN-SUFFIX,parallels.com
 # 字节跳动 SDK 直连例外，优先于 TikTok 通用规则
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN,mssdk.bytedance.com
+
+# Rex 官方 API、静态资源及更新下载
+DOMAIN,api.rexnow.tv
+DOMAIN,assets.rexnow.tv
+DOMAIN,updates.rexnow.app
