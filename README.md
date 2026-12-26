@@ -150,6 +150,7 @@ Surge 的影视区使用 Emby 直连、Emby 代理、媒体代理合并清单和
 - [台湾 IPv4 清单](dailoanip.list)的来源和生成日期尚未核实。启用前先核对网段归属与更新方式。
 - [Gameupdate](Gameupdate)按游戏资源域名匹配。需要补游戏下载节点时，按日志添加具体主机，避免把共享 CDN 的其他业务一起直连。
 - [Steam 登录 CM](Game/Steam-Login.list)用于国际版连接管理服务器。放在 SteamCN 及游戏下载直连规则之前，绑定 `Steam`；保留 `steamcontent.com`、连通性探测及原有下载规则。2026-12-26 已在 Surge Mac 回读验证匹配，客户端账号登录结果待确认。
+- [Steam 游戏下载](Game/Steam-Download.list)配套 [Steam 非下载业务](Game/Steam-Proxy.list)。先匹配下载直连，再匹配非下载服务走 Steam，最后将 Steam 进程及子进程绑定 Steam。两份列表须位于 SteamCN / GameDownload 等通用直连规则之前。仅游戏内容 CDN 直连；客户端更新、云存档、用户资源及连接检测走 Steam。旧 Steam-Login.list 保留兼容。
 - [Meta 社交旧清单](facebook.list)含 Facebook、Instagram 和 ASN 匹配，引用前核对客户端支持与策略范围。
 
 
