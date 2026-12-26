@@ -1,0 +1,32 @@
+# Steam 非游戏下载业务：统一绑定 Steam 策略组
+# 与 Steam-Download.list 配套，下载规则必须在本规则之前。
+# 登录、CM、Steam Guard、商店、社区、好友、云存档、用户资源、客户端更新、连接检测。
+DOMAIN-SUFFIX,steampowered.com
+DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,steamcommunity.com
+DOMAIN-SUFFIX,steamstatic.com
+DOMAIN-SUFFIX,steamusercontent.com
+DOMAIN-SUFFIX,steamchina.com
+DOMAIN-SUFFIX,steam-api.com
+DOMAIN-SUFFIX,steam-chat.com
+DOMAIN-SUFFIX,steamconnecttest.com
+DOMAIN-SUFFIX,steamgames.com
+DOMAIN-SUFFIX,steamdeck.com
+DOMAIN-SUFFIX,steam.tv
+DOMAIN-SUFFIX,s.team
+DOMAIN-SUFFIX,valvesoftware.com
+DOMAIN-SUFFIX,valve.net
+DOMAIN,steamcloud-hk.storage.googleapis.com
+DOMAIN,client-update.queniuqe.com
+DOMAIN,steamcdn-a.akamaihd.net
+DOMAIN,steamcommunity-a.akamaihd.net
+DOMAIN,steamstore-a.akamaihd.net
+DOMAIN,steamusercontent-a.akamaihd.net
+DOMAIN,steamuserimages-a.akamaihd.net
+DOMAIN,steamvideo-a.akamaihd.net
+DOMAIN,steambroadcast.akamaized.net
+DOMAIN,steammobile.akamaized.net
+DOMAIN,steampipe-partner.akamaized.net
+DOMAIN,steampowered.com.8686c.com
+DOMAIN,steamstatic.com.8686c.com
+DOMAIN,wmsjsteam.com
